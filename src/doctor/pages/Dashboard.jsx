@@ -122,7 +122,7 @@ export default function Dashboard() {
                 <Bell className="text-gray-600" />
               </button>
               <CircleUserRound  size={34} onClick={()=>{navigate('/profile')}} className="text-blue-600 cursor-pointer" />
-              <LogOut onClick={logout}/>
+              <LogOut onClick={()=>{logout();navigate("/")}}/>
             </div>
           </nav>
         </header>
